@@ -2,6 +2,10 @@
 
 This GitHub repository holds the KiCad files for the Hydration Station circuit board and the embedded software running on the Nano and the ESP32.
 
+# Terminal commmands to connect data
+
+pip3 install pyserial requests
+DEVICE_API_KEY="a71dc8b690483e458a7585c458a6bddc" python3 usb_bridge.py
 
 
 # Electrical Overview
