@@ -1,8 +1,8 @@
 # Hydration Station Electrical and Embedded software
 
-This GitHub repository holds the KiCad files for the Hydration Station circuit board and the embedded software running on the Nano and the ESP32.
+This GitHub repository holds the KiCad files for the Hydration Station circuit board and the embedded software running on the Nano.
 
-
+when you want to see this info generated onto the website you plug in a aptop to record the data as it collects.
 
 # Electrical Overview
 
